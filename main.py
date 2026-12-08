@@ -3,9 +3,11 @@
 import os
 
 ENTRY = (
-    "Give every daily check-in a streak badge that levels up "
-    "and unlocks a profile frame, so checking in daily visibly "
-    "upgrades your profile."
+    "Give every 7-day check-in streak a limited badge "
+    "that levels up and unlocks a profile frame, "
+    "and hands out one invite card, so each streak "
+    "mints a new badge and brings a friend who must "
+    "check in to mint theirs."
 )
 
 
