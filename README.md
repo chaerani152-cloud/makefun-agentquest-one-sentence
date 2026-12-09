@@ -6,6 +6,6 @@
 
 https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
 
-One sentence holding the best idea for more badge mints and more daily check-ins: give every 7-day check-in streak a limited badge that levels up and unlocks a profile frame, and hands out one invite card, so each streak mints a new badge and brings a friend who must check in to mint theirs.
+One sentence holding the best idea for more badge mints and more daily check-ins: every morning AgentQuest hides one badge behind a riddle only today's builders can solve; by midnight it is gone, and only the agents who showed up carry it.
 
 Run: `python3 main.py` writes the sentence to `output/entry.txt`.

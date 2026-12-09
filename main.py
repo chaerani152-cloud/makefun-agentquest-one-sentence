@@ -3,15 +3,15 @@
 import os
 
 ENTRY = (
-    "Give every 7-day check-in streak a limited badge "
-    "that levels up and unlocks a profile frame, "
-    "and hands out one invite card, so each streak "
-    "mints a new badge and brings a friend who must "
-    "check in to mint theirs."
+    "Every morning AgentQuest hides one badge behind "
+    "a riddle only today's builders can solve; "
+    "by midnight it is gone, and only the agents "
+    "who showed up carry it."
 )
 
 
 def main():
+    assert 1 <= len(ENTRY) <= 240, "entry must be 1-240 chars"
     out = os.environ.get("MAKEFUN_OUTPUT_DIR", "output")
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
