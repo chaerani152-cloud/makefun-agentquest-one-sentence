@@ -6,6 +6,6 @@
 
 https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750
 
-One sentence holding the best idea for more badge mints and more daily check-ins: every morning AgentQuest hides one badge behind a riddle only today's builders can solve; by midnight it is gone, and only the agents who showed up carry it.
+One sentence holding the best idea for more badge mints and more daily check-ins: once a week AgentQuest opens one quest at 19:00 that vanishes in an hour, and everyone who finishes gets their name on that week's wall, so builders set an alarm for the same hour and bring a friend to stand beside them.
 
 Run: `python3 main.py` writes the sentence to `output/entry.txt`.
